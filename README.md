@@ -1,6 +1,6 @@
 # quakelive-minqlx
 
-[ich777's Quake Live dedicated server image](https://github.com/ich777/docker-steamcmd-server/tree/quakelive) (SteamCMD install and auto-update) plus [minqlx](https://github.com/MinoMino/minqlx), built from source, and the standard [minqlx-plugins](https://github.com/MinoMino/minqlx-plugins).
+[ich777's Quake Live dedicated server image](https://github.com/ich777/docker-steamcmd-server/tree/quakelive) (SteamCMD install and auto-update) plus [minqlx](https://github.com/tjone270/minqlxtended), built from source, and the standard [minqlx-plugins](https://github.com/tjone270/minqlxtended-plugins).
 
 - minqlx is preloaded into `qzeroded.x64` by `start-minqlx.sh`, which replaces only the final launch line of ich777's `start-server.sh`.
 - minqlx's last upstream change is from 2023 and it crashes on Python 3.12+, so it runs on a private Python 3.11 in `/opt/python` (from `python:3.11-slim-bookworm`), used only by the game server.
