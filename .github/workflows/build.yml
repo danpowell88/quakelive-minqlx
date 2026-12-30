@@ -40,6 +40,7 @@ jobs:
           context: .
           push: true
           pull: true
+          no-cache: ${{ github.event_name == 'schedule' }}   # cached apt layers would miss security updates
           tags: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:${{ steps.set_tag.outputs.tag }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
